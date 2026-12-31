@@ -1,0 +1,73 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://corpse-zhao.github.io/banli/banner.jpg",
+  "tintColor": "#5b5bd6",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "CC模块背景"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本 0.2.214 · iphoneos-arm64"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "自建控制中心原生模块，支持承载系统原生模块、自定义尺寸和背景。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": {
+            "x": 240,
+            "y": 135
+          },
+          "screenshots": [
+            {
+              "accessibilityText": "CC模块背景 预览图",
+              "url": "https://corpse-zhao.github.io/banli/banner.jpg"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包名",
+          "text": "com.yechen.ccmodulebackground"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.2.214"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "夜辰"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 deb",
+          "action": "https://corpse-zhao.github.io/banli/debs/com.yechen.ccmodulebackground_0.2.214_iphoneos-arm64.deb"
+        }
+      ]
+    }
+  ]
+}

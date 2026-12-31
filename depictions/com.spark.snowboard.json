@@ -1,0 +1,73 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://corpse-zhao.github.io/banli/banner.jpg",
+  "tintColor": "#5b5bd6",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "SnowBoard"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本 1.5.50 · iphoneos-arm64"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Snowboard本体，所有扩展都将依赖此插件，单独使用可以更换桌面图标（抖动后双击）等其他功能，此源仅作备份与注释。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": {
+            "x": 240,
+            "y": 135
+          },
+          "screenshots": [
+            {
+              "accessibilityText": "SnowBoard 预览图",
+              "url": "https://corpse-zhao.github.io/banli/banner.jpg"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包名",
+          "text": "com.spark.snowboard"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.5.50"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "Spark"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 deb",
+          "action": "https://corpse-zhao.github.io/banli/debs/com.spark.snowboard_1.5.50_iphoneos-arm64.deb"
+        }
+      ]
+    }
+  ]
+}

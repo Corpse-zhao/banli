@@ -1,0 +1,73 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://corpse-zhao.github.io/banli/banner.jpg",
+  "tintColor": "#5b5bd6",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "SuMusicPlayerCC"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本 1.0.1 · iphoneos-arm64"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "控制中心音乐播放器",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": {
+            "x": 240,
+            "y": 135
+          },
+          "screenshots": [
+            {
+              "accessibilityText": "SuMusicPlayerCC 预览图",
+              "url": "https://corpse-zhao.github.io/banli/banner.jpg"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包名",
+          "text": "com.susu.sumusicplayercc"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "苏苏"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 deb",
+          "action": "https://corpse-zhao.github.io/banli/debs/com.susu.sumusicplayercc_1.0.1_iphoneos-arm64.deb"
+        }
+      ]
+    }
+  ]
+}
