@@ -6,10 +6,12 @@ Codename: stable
 Architectures: iphoneos-arm64e iphoneos-arm64 all
 Components: main
 Description: 板栗仁的越狱插件源（roothide / arm64e）
-Date: Thu, 31 Dec 2026 04:08:07 UTC
+Date: Thu, 31 Dec 2026 04:16:27 UTC
 SHA256:
  6378835b0efdbd58a1186194ea9698aa8198d2648ecf07da4955886ecbd21a69     3801 Packages
  d2f0b1738f2d1dc677aa3d6769f551f73122fcb64cadd18c9bc4827b3983b205     1541 Packages.gz
+ b447d00a555a14f58e934444b6f67fbe8ba19dbc5f90213341112de446566de1     1656 Packages.bz2
 MD5sum:
  658e804bffaf20571b29c959647260b1     3801 Packages
  8f71c7990a09b9108520df3a9430912e     1541 Packages.gz
+ f4e0479906b049b6b0c9d1e6fd704256     1656 Packages.bz2
